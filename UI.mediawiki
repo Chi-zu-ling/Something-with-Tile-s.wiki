@@ -1,0 +1,29 @@
+# UI:
+	
+
+Tilesarea
+	Grid (playfield)
+		12x12(for now) 
+		Tile highlight (highlights tile current tile can be placed at tile placement)
+		Point Display Ingame
+		TileInformation
+
+		(Nae) -MiniInfo when hovering over Tile
+
+	MainMenu (where you potentially pick the tiles you want to build)
+		Start button
+			Pick tiles wanted
+				Confirm and start game
+(quit if needed)
+Options button  (also available in game)	
+
+	Leaderboard
+		Point display	(Top Center)
+
+	Options
+		Sound (volume)
+	
+
+	Info area: (tile descriptions, either on hover, or fixed place on the screen)
+
+	On hover over the grid tile, display the name right of the cursor.
