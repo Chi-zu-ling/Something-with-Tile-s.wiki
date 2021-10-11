@@ -18,7 +18,7 @@ Grassland, Mountain, Ocean
 
 C.O.B.P == Can Only Be Placed
 
-Name Condition /n
+Name Condition \n
 Points + Bonus
 
 Forest - C.O.B.P on Grassland
