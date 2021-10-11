@@ -18,19 +18,19 @@ Grassland, Mountain, Ocean
 
 C.O.B.P == Can Only Be Placed
 
-Name Condition \n
+Name - Condition : 
 Points + Bonus
 
-Forest - C.O.B.P on Grassland
+Forest - C.O.B.P on Grassland : 
 Base 1 + 1 for each adjacent forest
 
-OreVein - C.O.B.P on Mountain
+OreVein - C.O.B.P on Mountain : 
 Base 1 + 1 for each adjacent Mountain
 
-River - C.O.B.P first adjacent to Ocean, all after only adjacent or river
+River - C.O.B.P first adjacent to Ocean, all after only adjacent or river : 
 1 + 1 for each river tile placed +10 if ending in mountain
 
-Meadow - C.O.B.P on grassland
+Meadow - C.O.B.P on grassland : 
 Base 1 + 1 for each adjacent Meadow
 
 
@@ -45,32 +45,32 @@ Start with specific tiles, once they are placed, grant other tiles.
 
 C.O.B.P == Can Only Be Placed
 
-Name -Condition
+Name -Condition : 
 Points Bonus
 
 
-Village - C.O.B.P. anywhere, except oceans and rivers
+Village - C.O.B.P. anywhere, except oceans and rivers : 
 5 + 3 for each adjacent tier 3 tiles
 
-Lumber - C.O.B.P on a tile adjacent to 2 forest tiles
+Lumber - C.O.B.P on a tile adjacent to 2 forest tiles : 
 5 + 2 for each adjacent Forest
 
-Smithy - C.O.B.P adjacent to mountain
+Smithy - C.O.B.P adjacent to mountain : 
 5 + 8 If placed adjacent to Mine
 
-Mine - C.O.B.P on mountain
+Mine - C.O.B.P on mountain : 
 5 If placed adjacent to Ore Vein
 
-Hunter’s Hut - C.O.B.P inside or adjacent to a forest, but may not border any other tier 3 tile
+Hunter’s Hut - C.O.B.P inside or adjacent to a forest, but may not border any other tier 3 tile : 
 10 N/A
 
-Fisher - C.O.B.P adjacent to an Ocean or River
+Fisher - C.O.B.P adjacent to an Ocean or River : 
 5 + 2 If placed adjacent to 2 rivers
 
-Farmer - C.O.B.P on grassland
+Farmer - C.O.B.P on grassland : 
 5 + 2 For each adjacent meadow
 
-Trader - C.O.B.P adjacent to Oceans or Rivers
+Trader - C.O.B.P adjacent to Oceans or Rivers : 
 5 x 1.5 For each other Trader on the map
 
 
