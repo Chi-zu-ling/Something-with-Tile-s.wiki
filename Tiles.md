@@ -3,12 +3,14 @@
 Pixel size: between 24 - 32
 Tiles are in theory 9 small tiles, creating 1 large tile
 
-	## Tier 1: 
+
+## Tier 1: 
 
 All of these tiles are minimum 8 tiles big (max grid 5x5)
 Grassland, Mountain, Ocean
 
-	## Tier 2: 
+
+## Tier 2: 
 
 C.O.B.P == Can Only Be Placed
 
@@ -30,7 +32,8 @@ Base 1 + 1 for each adjacent Meadow
 
 (If too blocky, add tier 1 tiles as tier 2 sized tiles which overwrite previous tiles)
 
-##Tier 3: 
+
+##Tier 3
 
 Start with specific tiles, once they are placed, grant other tiles. 
 
