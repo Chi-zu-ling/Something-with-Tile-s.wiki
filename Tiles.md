@@ -4,10 +4,14 @@ Pixel size: between 24 - 32
 Tiles are in theory 9 small tiles, creating 1 large tile
 
 
+
+
 ## Tier 1: 
 
 All of these tiles are minimum 8 tiles big (max grid 5x5)
 Grassland, Mountain, Ocean
+
+
 
 
 ## Tier 2: 
@@ -33,7 +37,9 @@ Base 1 + 1 for each adjacent Meadow
 (If too blocky, add tier 1 tiles as tier 2 sized tiles which overwrite previous tiles)
 
 
-##Tier 3
+
+
+## Tier 3
 
 Start with specific tiles, once they are placed, grant other tiles. 
 
@@ -69,6 +75,7 @@ Trader - C.O.B.P adjacent to Oceans or Rivers
 
 
 
+
 ## Hidden Tiles:
 
 Beach: created when grass is adjacent to ocean.
@@ -81,15 +88,19 @@ River idea (starts at ocean, 1x1, next one can only be placed adjacent to other 
 Marshland Idea (Marshland if created become unusable, essentially a ‘no man's land’, removing any potential point gains for this tile in the future)
 
 
+
+
 ## IdeaCorner:
 To consider once base stands: (other idea: world starts as ocean (or some less usable tile) and you can place any tile on it overwriting the tile below it, starting with a fixed number of tiles in different sizes, Tier 1 tiles have varying sizes and undefined shapes (rotating not possible?))
 
 Desert: Possible Tier 1 Tile (or all tiles are Desert when game starts)
-	Archeologist: C.O.B.P in desert, creates points out of unusable terrain
+
+Archeologist: C.O.B.P in desert, creates points out of unusable terrain
 
 Oasis: Created on tile adjacent to Desert and River
 
 Tropical: created when desert is adjacent to ocean.
-	Tropical Ocean: More points compared to normal ocean
+
+Tropical Ocean: More points compared to normal ocean
 
 Temple: When there are still deserts on the map at the beginning of tier 3, it creates one and only one temple.
