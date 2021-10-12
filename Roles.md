@@ -8,5 +8,5 @@ Peter: UI
 Nae: game logic and tweaking
 
 
-Art: animation student or not
+Art: animation students (currently Neb and Arthur)
 
